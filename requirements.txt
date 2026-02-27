@@ -1,0 +1,10 @@
+# ── Core ─────────────────────────────────────────────────────────────────────
+python-binance==1.0.19          # Binance REST + WebSocket client
+pydantic==2.7.1                 # Data validation (v2 API)
+typer[all]==0.12.3              # CLI framework (includes rich)
+rich==13.7.1                    # Terminal formatting / tables
+python-dotenv==1.0.1            # .env file loader
+
+# ── HTTP / async (pulled in by python-binance) ───────────────────────────────
+requests>=2.31.0
+aiohttp>=3.9.0
